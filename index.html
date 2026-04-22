@@ -4,10 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>For My Motki Bubu</title>
-    <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <div id="particles-js"></div>
+
     <div class="main-container">
         <div class="header-gif-container">
             <img src="assets/gifs/main-bubu.gif" alt="Bubu Dudu Welcome" class="main-gif">
@@ -17,11 +20,63 @@
         <p class="subtitle">Setiap hari adalah cerita baru bersamamu 💖</p>
 
         <div class="button-list">
+            
+            <a href="pages/22-april-2026.html" class="diary-btn">
+                <span class="btn-text">22 April 2026</span>
+                <span class="btn-arrow">→</span>
+            </a>
+
             <a href="pages/21-april-2026.html" class="diary-btn">
                 <span class="btn-text">21 April 2026</span>
                 <span class="btn-arrow">→</span>
             </a>
+
         </div>
     </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        particlesJS("particles-js", {
+            "particles": {
+                "number": {
+                    "value": 120, /* Jumlah salju diperbanyak */
+                    "density": { "enable": true, "value_area": 800 }
+                },
+                "color": { "value": "#ffffff" },
+                "shape": { 
+                    "type": "circle",
+                    "stroke": {
+                        "width": 1, /* Diberi garis tepi tipis agar kontras */
+                        "color": "#ffb6c1" /* Warna garis tepi pink gelap */
+                    }
+                },
+                "opacity": {
+                    "value": 1.0, /* Dibuat paling tajam/solid */
+                    "random": true
+                },
+                "size": {
+                    "value": 8, /* Ukuran salju diperbesar */
+                    "random": true
+                },
+                "move": {
+                    "enable": true,
+                    "speed": 2, /* Sedikit dipercepat */
+                    "direction": "bottom",
+                    "random": true,
+                    "straight": false,
+                    "out_mode": "out",
+                    "bounce": false
+                }
+            },
+            "interactivity": {
+                "events": {
+                    "onhover": { "enable": false },
+                    "onclick": { "enable": false },
+                    "resize": true
+                }
+            },
+            "retina_detect": true
+        });
+    </script>
 </body>
 </html>

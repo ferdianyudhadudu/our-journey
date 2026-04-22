@@ -5,6 +5,7 @@
     --text-pink: #d81b60;
     --btn-bg: #ffb6c1;
     --btn-hover: #ff69b4;
+    --line-height: 32px;
 }
 
 * {
@@ -23,6 +24,17 @@ body {
     padding: 20px;
 }
 
+/* Latar Belakang Efek Salju */
+#particles-js {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+/* --- HALAMAN UTAMA --- */
 .main-container {
     background-color: var(--card-bg);
     max-width: 500px;
@@ -32,6 +44,7 @@ body {
     box-shadow: 0 10px 30px rgba(216, 27, 96, 0.1);
     text-align: center;
     position: relative;
+    z-index: 1; /* Berada di atas salju */
     margin-top: 20px;
     height: fit-content;
 }
@@ -39,6 +52,7 @@ body {
 .main-gif {
     width: 180px;
     height: auto;
+    margin-bottom: 20px;
 }
 
 .main-title {
@@ -82,7 +96,7 @@ body {
     box-shadow: 0 5px 15px rgba(255, 182, 193, 0.5);
 }
 
-/* HALAMAN SURAT */
+/* --- HALAMAN SURAT --- */
 .letter-page {
     align-items: center;
 }
@@ -95,63 +109,82 @@ body {
     padding: 40px;
     box-shadow: 0 10px 30px rgba(216, 27, 96, 0.1);
     position: relative;
-    background-image: repeating-linear-gradient(transparent, transparent 31px, #ffb6c1 31px, #ffb6c1 32px);
-    line-height: 32px;
-    min-height: 500px; /* Ditambah tinggi minimalnya */
+    z-index: 1; /* Berada di atas salju */
+    background-image: repeating-linear-gradient(
+        transparent, 
+        transparent 31px, 
+        #ffb6c1 31px, 
+        #ffb6c1 32px
+    );
+    padding-top: 64px; 
+    line-height: var(--line-height);
+    min-height: 600px;
 }
 
 .back-btn {
-    display: inline-block;
+    position: absolute;
+    top: 20px;
+    left: 40px;
     text-decoration: none;
     color: var(--text-pink);
     font-weight: 600;
-    margin-bottom: 20px;
     background-color: var(--bg-color);
     padding: 5px 15px;
     border-radius: 10px;
     font-size: 14px;
+    z-index: 20;
 }
 
 .date-text {
     text-align: right;
     font-size: 14px;
     color: #a0522d;
-    margin-bottom: 20px;
+    margin-bottom: var(--line-height);
 }
 
 .salutation {
     color: var(--text-pink);
     font-size: 22px;
-    margin-bottom: 10px;
+    margin-bottom: var(--line-height);
+    font-weight: 700;
 }
 
 .content p {
     font-size: 16px;
-    margin-bottom: 15px;
+    margin-bottom: var(--line-height);
     text-align: justify;
+    color: var(--text-dark);
 }
 
 .corner-gif {
     position: absolute;
-    bottom: -10px;
+    bottom: 5px;
     width: 110px;
     height: auto;
-    z-index: 10;
+    z-index: 5;
+    pointer-events: none;
 }
 
 .corner-right {
-    right: -10px;
+    right: 5px;
 }
 
 .corner-left {
-    left: -10px;
+    left: 5px;
 }
 
 @media (max-width: 600px) {
     .letter-container {
         padding: 20px;
+        padding-top: 80px;
+    }
+    .back-btn {
+        left: 20px;
     }
     .corner-gif {
-        width: 90px;
+        width: 80px;
+    }
+    .content p {
+        font-size: 15px;
     }
 }
