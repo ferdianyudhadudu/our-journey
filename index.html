@@ -21,6 +21,11 @@
 
         <div class="button-list">
             
+            <a href="pages/23-april-2026.html" class="diary-btn">
+                <span class="btn-text">23 April 2026</span>
+                <span class="btn-arrow">→</span>
+            </a>
+
             <a href="pages/22-april-2026.html" class="diary-btn">
                 <span class="btn-text">22 April 2026</span>
                 <span class="btn-arrow">→</span>
@@ -39,28 +44,27 @@
         particlesJS("particles-js", {
             "particles": {
                 "number": {
-                    "value": 120, /* Jumlah salju diperbanyak */
+                    "value": 50,
                     "density": { "enable": true, "value_area": 800 }
                 },
                 "color": { "value": "#ffffff" },
-                "shape": { 
-                    "type": "circle",
-                    "stroke": {
-                        "width": 1, /* Diberi garis tepi tipis agar kontras */
-                        "color": "#ffb6c1" /* Warna garis tepi pink gelap */
-                    }
-                },
+                "shape": { "type": "circle" },
                 "opacity": {
-                    "value": 1.0, /* Dibuat paling tajam/solid */
-                    "random": true
+                    "value": 0.8,
+                    "random": true,
+                    "anim": { "enable": false }
                 },
                 "size": {
-                    "value": 8, /* Ukuran salju diperbesar */
-                    "random": true
+                    "value": 4,
+                    "random": true,
+                    "anim": { "enable": false }
+                },
+                "line_linked": {
+                    "enable": false /* Garis dihilangkan agar murni seperti salju */
                 },
                 "move": {
                     "enable": true,
-                    "speed": 2, /* Sedikit dipercepat */
+                    "speed": 1.5,
                     "direction": "bottom",
                     "random": true,
                     "straight": false,
@@ -69,6 +73,7 @@
                 }
             },
             "interactivity": {
+                "detect_on": "canvas",
                 "events": {
                     "onhover": { "enable": false },
                     "onclick": { "enable": false },
