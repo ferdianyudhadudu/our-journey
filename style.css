@@ -5,7 +5,7 @@
     --text-pink: #d81b60;
     --btn-bg: #ffb6c1;
     --btn-hover: #ff69b4;
-    --line-height: 32px;
+    --line-height: 32px; /* Kunci ukuran garis */
 }
 
 * {
@@ -44,7 +44,7 @@ body {
     box-shadow: 0 10px 30px rgba(216, 27, 96, 0.1);
     text-align: center;
     position: relative;
-    z-index: 1; /* Berada di atas salju */
+    z-index: 1;
     margin-top: 20px;
     height: fit-content;
 }
@@ -109,14 +109,14 @@ body {
     padding: 40px;
     box-shadow: 0 10px 30px rgba(216, 27, 96, 0.1);
     position: relative;
-    z-index: 1; /* Berada di atas salju */
+    z-index: 1;
     background-image: repeating-linear-gradient(
         transparent, 
         transparent 31px, 
         #ffb6c1 31px, 
         #ffb6c1 32px
     );
-    padding-top: 64px; 
+    padding-top: 64px; /* Desktop: Kelipatan 32 */
     line-height: var(--line-height);
     min-height: 600px;
 }
@@ -173,10 +173,11 @@ body {
     left: 5px;
 }
 
+/* --- PERBAIKAN TAMPILAN HP --- */
 @media (max-width: 600px) {
     .letter-container {
         padding: 20px;
-        padding-top: 80px;
+        padding-top: 64px; /* HP: Sudah diubah jadi kelipatan 32 agar tidak nabrak garis */
     }
     .back-btn {
         left: 20px;
