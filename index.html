@@ -11,7 +11,7 @@
 
     <div id="particles-js"></div>
 
-    <div class="main-container">
+    <div class="main-container floating-anim">
         <div class="header-gif-container">
             <img src="assets/gifs/main-bubu.gif" alt="Bubu Dudu Welcome" class="main-gif">
         </div>
@@ -21,6 +21,11 @@
 
         <div class="button-list">
             
+            <a href="pages/24-april-2026.html" class="diary-btn">
+                <span class="btn-text">24 April 2026</span>
+                <span class="btn-arrow">→</span>
+            </a>
+
             <a href="pages/22-april-2026.html" class="diary-btn">
                 <span class="btn-text">22 April 2026</span>
                 <span class="btn-arrow">→</span>
@@ -38,28 +43,15 @@
     <script>
         particlesJS("particles-js", {
             "particles": {
-                "number": {
-                    "value": 50,
-                    "density": { "enable": true, "value_area": 800 }
-                },
-                "color": { "value": "#ffffff" },
+                "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+                "color": { "value": ["#ffffff", "#ffb6c1", "#ff69b4"] }, /* Putih & Gradasi Pink */
                 "shape": { "type": "circle" },
-                "opacity": {
-                    "value": 0.8,
-                    "random": true,
-                    "anim": { "enable": false }
-                },
-                "size": {
-                    "value": 4,
-                    "random": true,
-                    "anim": { "enable": false }
-                },
-                "line_linked": {
-                    "enable": false
-                },
+                "opacity": { "value": 0.7, "random": true },
+                "size": { "value": 5, "random": true },
+                "line_linked": { "enable": false },
                 "move": {
                     "enable": true,
-                    "speed": 1.5,
+                    "speed": 2,
                     "direction": "bottom",
                     "random": true,
                     "straight": false,
@@ -67,14 +59,7 @@
                     "bounce": false
                 }
             },
-            "interactivity": {
-                "detect_on": "canvas",
-                "events": {
-                    "onhover": { "enable": false },
-                    "onclick": { "enable": false },
-                    "resize": true
-                }
-            },
+            "interactivity": { "detect_on": "canvas", "events": { "resize": true } },
             "retina_detect": true
         });
     </script>

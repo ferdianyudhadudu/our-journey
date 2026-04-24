@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24 April 2026 - Spesial buat Bubu</title>
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Gaya khusus untuk tombol video agar beda dari tombol menu utama */
+        .video-menu {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .v-btn {
+            background: #fff;
+            border: 2px solid #ffb6c1;
+            padding: 12px;
+            border-radius: 15px;
+            color: #d81b60;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 14px;
+        }
+        .v-btn:hover {
+            background: #ffb6c1;
+            color: white;
+        }
+        .video-display {
+            margin-top: 25px;
+            display: none; /* Sembunyi dulu sebelum diklik */
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            background: #000;
+        }
+        video {
+            width: 100%;
+            display: block;
+        }
+    </style>
+</head>
+<body class="letter-page">
+
+    <div class="letter-container">
+        <a href="../index.html" class="back-btn">← Kembali</a>
+
+        <div class="paper">
+            <p class="date-text">Bandung, 24 April 2026</p>
+            <h2 class="salutation">Halo Motki Bubu sayang,</h2>
+            
+            <div class="content">
+                <p>Khusus hari ini, aku nyoba hal yang beda wkwk. Aku mau tunjukin video yang aku suka banget trs ngingetin ke kamu juga hehe.</p>
+                <p>Coba pilih tombol di bawah ini ya :D</p>
+
+                <div class="video-menu">
+                    <button class="v-btn" onclick="playVideo('../assets/video/video1.mp4')">✨ Kamu di Mataku</button>
+                    <button class="v-btn" onclick="playVideo('../assets/video/video2.mp4')">🏆 Saat Kita Berhasil 1</button>
+                    <button class="v-btn" onclick="playVideo('../assets/video/video3.mp4')">🏆 Saat Kita Berhasil 2</button>
+                </div>
+
+                <div id="video-area" class="video-display">
+                    <video id="main-video" controls>
+                        <source id="video-src" src="" type="video/mp4">
+                        Browser kamu nggak support video nih.
+                    </video>
+                </div>
+                
+                <div style="height: 50px;"></div>
+                <p>Makasih ya sudah berjuang bareng sampai sekarang. I'm so proud of us.</p>
+                <div style="height: 100px;"></div>
+            </div>
+        </div>
+
+        <img src="../assets/gifs/corner-bubu-1.gif" alt="Bubu" class="corner-gif corner-left">
+        <img src="../assets/gifs/corner-bubu-2.gif" alt="Dudu" class="corner-gif corner-right">
+    </div>
+
+    <script>
+        function playVideo(source) {
+            const area = document.getElementById('video-area');
+            const video = document.getElementById('main-video');
+            const videoSrc = document.getElementById('video-src');
+
+            area.style.display = 'block';
+            videoSrc.src = source;
+            video.load(); // Load ulang video baru
+            video.play(); // Langsung putar
+            
+            // Scroll otomatis ke video agar Bubu langsung lihat
+            area.scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
