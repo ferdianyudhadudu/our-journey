@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Motkiiii Bubu</title>
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .dream-container {
+            max-width: 600px;
+            width: 100%;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 30px;
+            padding: 30px;
+            box-shadow: 0 15px 35px rgba(216, 27, 96, 0.1);
+            position: relative;
+            z-index: 1;
+        }
+        .house-section {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        .house-section p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #8b4513;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        .dream-img {
+            width: 100%;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            margin-bottom: 10px;
+            display: block;
+        }
+        .intro-text {
+            font-style: italic;
+            color: #d81b60;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .back-btn-dream {
+            display: inline-block;
+            margin-bottom: 20px;
+            text-decoration: none;
+            color: #d81b60;
+            font-weight: 700;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body class="letter-page">
+
+    <audio id="bg-music" src="../assets/music/lagu-rumah.mp3" loop></audio>
+
+    <div class="dream-container">
+        <a href="25-april-2026.html" class="back-btn-dream">← Kembali ke Surat</a>
+
+        <div class="intro-text">
+            <p>Btw dari video Rico ama Virly yang kamu share, aku jujur juga pengen banget bisa beli rumah secepatnya, semoga kita bisa segera bangun rumah impian kita ya</p>
+            <p>Tapi buat hiburan, gimana kalo kita bayangin konsep rumah kita nanti? Xixixixi</p>
+        </div>
+
+        <div class="house-section">
+            <p>Kamu suka ga kalau bentuk rumah kita nanti kayak gini? :D</p>
+            <img src="../assets/images/rumah.webp" alt="Rumah Impian" class="dream-img">
+        </div>
+
+        <div class="house-section">
+            <p>Nanti rumahnya kita hias terus kita kasih tanaman xixi, jadi kita bisa sambil berkebun, kalo Abah mampir pasti juga suka deh</p>
+            <img src="../assets/images/garden.jpg" alt="Taman Rumah" class="dream-img">
+        </div>
+
+        <div class="house-section">
+            <p>Nanti ruang keluarga isinya ini hehe, tempat keluarga kecil kita kumpul dan ngobrol hehe, tambah seru kalau ada keluarga aku dan kamu juga wkwk</p>
+            <img src="../assets/images/family.jpg" alt="Ruang Keluarga" class="dream-img">
+        </div>
+
+        <div class="house-section">
+            <p>Nah ini dapurnya hehe, jadi kita bisa masak bareng-bareng disini :D</p>
+            <img src="../assets/images/dapur.jpg" alt="Dapur" class="dream-img">
+        </div>
+
+        <div class="house-section">
+            <p>Terus nanti kalo kita makan disini xixixi</p>
+            <img src="../assets/images/makan.avif" alt="Ruang Makan" class="dream-img">
+        </div>
+
+        <div class="house-section">
+            <p>Jangan lupaaaa, ada ruang khusus favorit kamu buat kamu ngelukis sambil aku ngeliatin kamu pas ngelukis wkkwwk</p>
+            <img src="../assets/images/drawing.jpg" alt="Ruang Melukis" class="dream-img">
+        </div>
+
+        <div style="height: 50px; text-align: center; color: #ffb6c1;">💖💖💖</div>
+    </div>
+
+    <script>
+        // Musik berputar saat klik pertama di layar
+        window.addEventListener('click', () => {
+            const music = document.getElementById('bg-music');
+            music.play();
+        }, { once: true });
+        
+        // Juga untuk sentuhan di HP
+        window.addEventListener('touchstart', () => {
+            const music = document.getElementById('bg-music');
+            music.play();
+        }, { once: true });
+    </script>
+</body>
+</html>
